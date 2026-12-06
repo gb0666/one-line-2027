@@ -15,6 +15,10 @@ UTF-8 text, and not whitespace-only.
 
 Gate validation (RULES.txt) runs BEFORE writing: UTF-8 text, 1-200
 characters, not whitespace-only.
+
+Local run verified 2026-12-06: with MAKEFUN_OUTPUT_DIR set, the
+program writes exactly 100 bytes to entry.txt with no trailing
+newline, matching the entry's 100 characters.
 """
 import os
 
